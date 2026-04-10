@@ -1,0 +1,168 @@
+.page {
+  width: 794px;
+  min-height: 1123px;
+  background: #fff;
+  color: #1a1a1a;
+  font-size: 10.5px;
+  line-height: 1.5;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+  font-family: 'Calibri', -apple-system, sans-serif;
+}
+
+.banner {
+  background: var(--accent);
+  padding: 40px 50px;
+  color: #fff;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 28px;
+}
+.bannerLeft { flex: 1; }
+.name {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  text-transform: uppercase;
+  line-height: 1.1;
+}
+.jobTitle {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.9);
+  margin-top: 8px;
+  font-weight: 300;
+  letter-spacing: 1px;
+}
+.photo, .photoPlaceholder {
+  width: 120px;
+  height: 120px;
+  border-radius: 8px;
+  border: 3px solid #fff;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+.photoPlaceholder {
+  background: rgba(255, 255, 255, 0.2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 44px;
+  font-weight: 800;
+}
+
+.contactRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  background: #f3f4f6;
+  padding: 14px 50px;
+  gap: 16px;
+  font-size: 10px;
+  color: #374151;
+  border-bottom: 3px solid var(--accent);
+}
+.contactCell strong {
+  display: block;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: var(--accent);
+  margin-bottom: 2px;
+}
+
+.body {
+  padding: 30px 50px 40px 50px;
+}
+
+.section { margin-bottom: 22px; }
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  margin-bottom: 12px;
+  padding-bottom: 6px;
+  border-bottom: 2px solid var(--accent);
+}
+.description {
+  font-size: 11px;
+  color: #374151;
+  line-height: 1.65;
+  text-align: justify;
+}
+
+.job { margin-bottom: 16px; }
+.jobRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 6px;
+  gap: 12px;
+}
+.jobNameCol { flex: 1; }
+.jobName { font-size: 12px; font-weight: 700; color: #1a1a1a; text-transform: uppercase; }
+.jobCompany { font-size: 10.5px; color: #374151; font-style: italic; margin-top: 2px; }
+.jobPeriod {
+  font-size: 10px;
+  color: #fff;
+  background: var(--accent);
+  padding: 4px 10px;
+  border-radius: 3px;
+  font-weight: 600;
+  white-space: nowrap;
+}
+.jobBullets { list-style: none; padding: 0; margin: 6px 0 0 0; }
+.jobBullets li {
+  font-size: 10.5px;
+  color: #374151;
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 3px;
+  line-height: 1.5;
+}
+.jobBullets li::before { content: '■'; color: var(--accent); position: absolute; left: 0; font-size: 7px; top: 4px; }
+.jobResult {
+  font-size: 10px;
+  color: #1a1a1a;
+  font-weight: 700;
+  margin-top: 6px;
+  padding: 5px 10px;
+  background: #f3f4f6;
+  border-left: 3px solid var(--accent);
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+}
+
+.edu { margin-bottom: 10px; }
+.eduDegree { font-size: 11px; font-weight: 700; color: #1a1a1a; }
+.eduSchool { font-size: 10px; color: #6b7280; font-style: italic; }
+.eduDescription { font-size: 10px; color: #374151; margin-top: 4px; line-height: 1.5; }
+
+.skillList { list-style: none; padding: 0; margin: 0; }
+.skillList li {
+  font-size: 10.5px;
+  color: #374151;
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 4px;
+}
+.skillList li::before { content: '▸'; color: var(--accent); position: absolute; left: 0; font-weight: 700; }
+
+.langRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10.5px;
+  color: #374151;
+  margin-bottom: 4px;
+  padding-bottom: 3px;
+  border-bottom: 1px dotted #d1d5db;
+}
+.langLevel { color: var(--accent); font-weight: 700; }
+
+.interestItem { font-size: 10.5px; color: #374151; margin-bottom: 6px; line-height: 1.5; }
+.interestItem strong { color: var(--accent); }

@@ -1,0 +1,189 @@
+/* Faithful reproduction of the "Automation Engineer Resume Sample.docx"
+   Google Docs layout.
+
+   Source uses a 2x2 table with column widths 7170 + 3300 twips
+   (approx 68% / 32%). Colors/sizes extracted directly from the docx
+   stylesheet:
+     Name/Title:   Arial 36pt bold #000
+     Subtitle:    Open Sans 13pt #2079c7
+     Heading1:    Open Sans 14pt bold #2079c7 (with bottom rule)
+     Heading2:    Arial 12pt bold #000
+     Heading3:     Open Sans 8pt #666
+     Body:        Open Sans 11pt #000
+
+   The layout is LEFT aligned in both columns and not centered. */
+
+.page {
+  width: 794px;
+  min-height: 1123px;
+  padding: 56px 64px 56px 64px;
+  background: #fff;
+  color: #000000;
+  font-size: 11px;
+  line-height: 1.5;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+  font-family: 'Open Sans', 'Arial', sans-serif;
+}
+
+/* ===== Row 0: header — 68 / 32 split ===== */
+.headerRow {
+  display: grid;
+  grid-template-columns: 68% 32%;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.headerLeft {
+  padding-right: 10px;
+}
+
+.name {
+  font-size: 36px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.1;
+  margin-bottom: 4px;
+  font-family: 'Arial', sans-serif;
+  letter-spacing: 0;
+}
+
+.subtitle {
+  font-size: 13px;
+  color: #2079c7;
+  font-weight: 400;
+  font-family: 'Open Sans', 'Arial', sans-serif;
+}
+
+.headerRight {
+  padding-top: 20px;
+  padding-left: 10px;
+}
+
+.contactLine {
+  font-size: 11px;
+  color: #000000;
+  line-height: 1.6;
+  font-family: 'Open Sans', 'Arial', sans-serif;
+}
+
+/* ===== Row 1: body — same 68 / 32 split ===== */
+.bodyRow {
+  display: grid;
+  grid-template-columns: 68% 32%;
+  gap: 24px;
+}
+
+.bodyLeft {
+  padding-right: 10px;
+}
+
+.bodyRight {
+  padding-left: 10px;
+  border-left: 0;
+}
+
+/* ===== Sections ===== */
+.section {
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  font-size: 14px;
+  font-weight: 700;
+  color: #2079c7;
+  letter-spacing: 0;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid #2079c7;
+  text-transform: none;
+  font-family: 'Open Sans', 'Arial', sans-serif;
+}
+
+.summary {
+  font-size: 11px;
+  color: #000000;
+  line-height: 1.6;
+  margin-bottom: 6px;
+}
+
+/* ===== Entries in the left column ===== */
+.entry {
+  margin-bottom: 16px;
+}
+
+.entryTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 3px;
+  line-height: 1.35;
+  font-family: 'Arial', sans-serif;
+}
+
+.entryCompany {
+  font-weight: 700;
+  color: #000000;
+}
+
+.entrySep {
+  font-weight: 400;
+  color: #000000;
+}
+
+.entryRole {
+  font-weight: 400;
+  color: #000000;
+  font-style: normal;
+}
+
+.entryDate {
+  font-size: 8px;
+  color: #666666;
+  font-weight: 400;
+  letter-spacing: 0.4px;
+  margin-bottom: 6px;
+  font-family: 'Open Sans', 'Arial', sans-serif;
+}
+
+.entryText {
+  font-size: 11px;
+  color: #000000;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.entryResult {
+  font-size: 11px;
+  color: #000000;
+  font-weight: 700;
+  margin-top: 5px;
+  margin-bottom: 0;
+}
+
+/* ===== Items in the right sidebar ===== */
+.sideItem {
+  font-size: 11px;
+  color: #000000;
+  line-height: 1.55;
+  margin-bottom: 4px;
+}
+
+/* Project entries in the sidebar — smaller stacked block */
+.sideEntry {
+  margin-bottom: 10px;
+}
+
+.sideEntryTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #000000;
+  line-height: 1.35;
+  margin-bottom: 2px;
+  font-family: 'Arial', sans-serif;
+}
+
+.sideEntryText {
+  font-size: 10.5px;
+  color: #000000;
+  line-height: 1.5;
+}

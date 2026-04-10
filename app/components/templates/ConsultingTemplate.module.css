@@ -1,0 +1,238 @@
+.page {
+  width: 794px;
+  min-height: 1123px;
+  padding: 60px 64px;
+  background: #fff;
+  color: #1c1917;
+  font-size: 10.5px;
+  line-height: 1.55;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+  font-family: 'Helvetica Neue', 'Arial', sans-serif;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 40px;
+  padding-bottom: 24px;
+  margin-bottom: 28px;
+  border-bottom: 3px solid var(--accent);
+}
+
+.nameBlock { flex: 1; }
+
+.name {
+  font-size: 38px;
+  font-weight: 300;
+  color: #1c1917;
+  letter-spacing: -0.5px;
+  line-height: 1.05;
+  text-transform: uppercase;
+}
+
+.accentLine {
+  width: 60px;
+  height: 3px;
+  background: var(--accent);
+  margin: 14px 0 10px 0;
+}
+
+.jobTitle {
+  font-size: 13px;
+  color: #57534e;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.contactBlock {
+  text-align: right;
+  font-size: 10px;
+  color: #57534e;
+  line-height: 1.8;
+  padding-top: 6px;
+}
+
+.section { margin-bottom: 24px; }
+
+.sectionTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 2.5px;
+  margin-bottom: 14px;
+  padding-bottom: 0;
+}
+
+.summary {
+  font-size: 11px;
+  color: #44403c;
+  line-height: 1.7;
+  text-align: justify;
+  padding-left: 16px;
+  border-left: 2px solid var(--accent);
+}
+
+.job {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.jobMeta {
+  width: 30px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.jobNumber {
+  font-size: 18px;
+  font-weight: 300;
+  color: var(--accent);
+  line-height: 1;
+}
+
+.jobLine {
+  flex: 1;
+  width: 1.5px;
+  background: #e7e5e4;
+  margin-top: 8px;
+}
+
+.jobBody { flex: 1; }
+
+.jobHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 8px;
+  gap: 12px;
+}
+
+.jobRole {
+  font-size: 13px;
+  font-weight: 700;
+  color: #1c1917;
+  letter-spacing: 0.2px;
+}
+
+.jobCompany {
+  font-size: 11px;
+  color: var(--accent);
+  font-weight: 500;
+  margin-top: 2px;
+}
+
+.jobPeriod {
+  font-size: 9.5px;
+  color: #78716c;
+  font-weight: 600;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding-top: 4px;
+}
+
+.jobBullets {
+  list-style: none;
+  padding: 0;
+  margin: 6px 0 0 0;
+}
+
+.jobBullets li {
+  font-size: 10.5px;
+  color: #44403c;
+  padding-left: 14px;
+  position: relative;
+  margin-bottom: 4px;
+  line-height: 1.55;
+}
+
+.jobBullets li::before {
+  content: '—';
+  color: var(--accent);
+  position: absolute;
+  left: 0;
+  font-weight: 700;
+}
+
+.impactBox {
+  margin-top: 10px;
+  padding: 10px 14px;
+  background: #fafaf9;
+  border-left: 3px solid var(--accent);
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.impactLabel {
+  font-size: 8.5px;
+  font-weight: 800;
+  color: var(--accent);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  white-space: nowrap;
+  padding-right: 10px;
+  border-right: 1px solid #d6d3d1;
+}
+
+.impactText {
+  font-size: 10.5px;
+  color: #1c1917;
+  font-weight: 600;
+  flex: 1;
+}
+
+.twoCol {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+}
+
+.edu { margin-bottom: 10px; }
+.eduDegree {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #1c1917;
+}
+.eduSchool {
+  font-size: 10px;
+  color: #78716c;
+  margin-top: 2px;
+}
+.eduDescription {
+  font-size: 10.5px;
+  color: #44403c;
+  margin-top: 4px;
+  line-height: 1.55;
+}
+
+.certItem {
+  font-size: 10.5px;
+  color: #44403c;
+  margin-bottom: 4px;
+  line-height: 1.5;
+}
+
+.expertiseItem {
+  font-size: 10.5px;
+  color: #44403c;
+  padding: 4px 0;
+  border-bottom: 1px dotted #e7e5e4;
+}
+
+.langRow {
+  font-size: 10.5px;
+  color: #44403c;
+  padding: 3px 0;
+}
+
+.langLevel {
+  color: var(--accent);
+  font-weight: 600;
+}

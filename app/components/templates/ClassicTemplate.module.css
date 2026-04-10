@@ -1,0 +1,136 @@
+.page {
+  width: 794px;
+  min-height: 1123px;
+  padding: 72px 90px;
+  background: #fff;
+  color: #1a1a1a;
+  font-size: 11px;
+  line-height: 1.55;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.12);
+  font-family: 'Cambria', 'Georgia', 'Times New Roman', serif;
+}
+
+.header {
+  text-align: left;
+  margin-bottom: 24px;
+  padding-bottom: 14px;
+  border-bottom: 1px solid #000;
+}
+
+.name {
+  font-size: 34px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #1a1a1a;
+  line-height: 1.1;
+}
+
+.jobTitle {
+  font-size: 13px;
+  color: var(--accent);
+  margin-top: 4px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.contactLines {
+  font-size: 10px;
+  color: #4b5563;
+  margin-top: 10px;
+  line-height: 1.45;
+  font-family: 'Calibri', -apple-system, sans-serif;
+}
+
+.section { margin-bottom: 18px; }
+
+.sectionTitle {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  padding-bottom: 4px;
+  border-bottom: 1.5px solid var(--accent);
+  font-family: 'Calibri', -apple-system, sans-serif;
+}
+
+.summary {
+  font-size: 11px;
+  color: #374151;
+  line-height: 1.65;
+  text-align: justify;
+  font-style: italic;
+}
+
+.job { margin-bottom: 14px; }
+.jobLine {
+  font-size: 12.5px;
+  color: #1a1a1a;
+  margin-bottom: 2px;
+}
+.jobCompany { font-weight: 700; }
+.sep { color: #6b7280; }
+.jobName {
+  font-weight: 600;
+  color: var(--accent);
+}
+
+.jobPeriod {
+  font-size: 9.5px;
+  color: #6b7280;
+  font-family: 'Calibri', -apple-system, sans-serif;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 6px;
+}
+
+.jobText {
+  font-size: 10.5px;
+  color: #374151;
+  line-height: 1.6;
+  text-align: justify;
+  font-family: 'Calibri', -apple-system, sans-serif;
+}
+
+.jobResult {
+  font-size: 10.5px;
+  color: #1a1a1a;
+  font-weight: 700;
+  margin-top: 5px;
+  font-family: 'Calibri', -apple-system, sans-serif;
+}
+
+.edu { margin-bottom: 10px; }
+.eduDegree { font-size: 11.5px; font-weight: 700; color: #1a1a1a; }
+.eduSchool { font-size: 10px; color: #4b5563; font-family: 'Calibri', -apple-system, sans-serif; }
+.eduDescription { font-size: 10.5px; color: #374151; margin-top: 4px; line-height: 1.5; font-family: 'Calibri', -apple-system, sans-serif; text-align: justify; }
+
+.plainList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  font-family: 'Calibri', -apple-system, sans-serif;
+  columns: 2;
+  column-gap: 24px;
+}
+.plainList li {
+  font-size: 10.5px;
+  color: #374151;
+  padding-left: 12px;
+  position: relative;
+  margin-bottom: 4px;
+  break-inside: avoid;
+}
+.plainList li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.inlineText {
+  font-size: 10.5px;
+  color: #374151;
+  font-family: 'Calibri', -apple-system, sans-serif;
+}

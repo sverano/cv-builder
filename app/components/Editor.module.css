@@ -1,0 +1,161 @@
+.editor {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.adviceBox {
+  background: linear-gradient(135deg, #fffbeb, #fef3c7);
+  border: 1px solid #fbbf24;
+  border-radius: 10px;
+  padding: 14px 16px;
+  font-size: 12px;
+  color: #78350f;
+}
+.adviceBox strong {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 13px;
+  color: #92400e;
+}
+.adviceText {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.section {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sectionTitle {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  color: #1a1a1a;
+  padding-bottom: 6px;
+  border-bottom: 2px solid #e8c170;
+}
+
+.section label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.section label span {
+  font-size: 11px;
+  font-weight: 600;
+  color: #555;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.section input[type='text'],
+.section input:not([type]),
+.section textarea {
+  padding: 9px 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 7px;
+  font-size: 13px;
+  background: #fff;
+  width: 100%;
+  transition: border-color 0.15s;
+}
+
+.section input:focus,
+.section textarea:focus {
+  outline: none;
+  border-color: #e8c170;
+}
+
+.section textarea {
+  resize: vertical;
+  font-family: inherit;
+}
+
+.row2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.rowWithBtn {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+.rowWithBtn input {
+  flex: 1;
+}
+
+.card {
+  background: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.bullets {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 8px;
+  border-left: 2px solid #e8c170;
+}
+
+.bulletRow {
+  display: flex;
+  gap: 6px;
+}
+
+.bulletRow input {
+  flex: 1;
+}
+
+.addBtn {
+  padding: 9px 12px;
+  background: #fff7e6;
+  color: #8a6d1a;
+  border: 1px dashed #e8c170;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 600;
+}
+.addBtn:hover {
+  background: #fef0d0;
+}
+
+.removeBtn {
+  padding: 7px 12px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  border-radius: 7px;
+  font-size: 11px;
+  font-weight: 600;
+}
+.removeBtn:hover {
+  background: #fee2e2;
+}
+
+.miniBtn {
+  width: 32px;
+  height: 32px;
+  border-radius: 7px;
+  background: #fef2f2;
+  color: #b91c1c;
+  border: 1px solid #fecaca;
+  font-size: 16px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.miniBtn:hover {
+  background: #fee2e2;
+}
