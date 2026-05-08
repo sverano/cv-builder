@@ -1,12 +1,12 @@
 export const defaultData = {
   firstName: 'Herman',
   lastName: 'Djatang',
-  title: 'Développeur Full-Stack Mobile & ERP',
+  title: 'Développeur Full-Stack Mobile | ERP | IA Souveraine | Fintech',
   photo: '',
   phone: '+225 076-714-0112',
   email: 'djatangh@gmail.com',
   location: 'Abidjan, Côte d\'Ivoire',
-  website: 'linkedin.com/in/herman-djatang',
+  website: 'linkedin.com/in/djatangh',
   birthDate: '',
   nationality: '',
   maritalStatus: '',
@@ -16,8 +16,8 @@ export const defaultData = {
   experiences: [
     {
       id: 1,
-      title: 'FULL-STACK DEVELOPER — ODOO 17',
-      company: 'Synelia — Abidjan, Côte d\'Ivoire',
+      title: 'FULL-STACK DEVELOPER - ODOO 17',
+      company: 'Synelia - Abidjan, Côte d\'Ivoire',
       period: 'Juil. 2025 - Aujourd\'hui',
       bullets: [
         'Développement de plus de 10 modules Odoo interconnectés (SIRH, Formation, Discipline, Achats, Budget)',
@@ -29,7 +29,7 @@ export const defaultData = {
     {
       id: 2,
       title: 'DÉVELOPPEUR FULL-STACK MOBILE',
-      company: 'Overnetflow — Abidjan, Côte d\'Ivoire',
+      company: 'Overnetflow - Abidjan, Côte d\'Ivoire',
       period: 'Nov. 2024 - Nov. 2025',
       bullets: [
         'Développement d\'applications mobiles multi-plateformes Flutter (Visite de Maintenance, Qualité Mobile)',
@@ -41,7 +41,7 @@ export const defaultData = {
     {
       id: 3,
       title: 'DÉVELOPPEUR FULL-STACK MOBILE',
-      company: 'CERCO Côte d\'Ivoire — Abidjan',
+      company: 'CERCO Côte d\'Ivoire - Abidjan',
       period: 'Sept. 2019 - Nov. 2023 (4 ans 11 mois)',
       bullets: [
         'Développement de l\'application multi-services MOÏSE en React Native & Firebase',
@@ -55,13 +55,13 @@ export const defaultData = {
     {
       id: 1,
       degree: 'Master 2 en Génie Logiciel',
-      school: 'Institut CERCO — Abidjan | 2022 - en cours',
+      school: 'Institut CERCO - Abidjan | 2022 - en cours',
       description: '',
     },
     {
       id: 2,
       degree: 'Licence en Informatique Industrielle et Maintenance',
-      school: 'Institut CERCO — Abidjan | 2018 - 2021',
+      school: 'Institut CERCO - Abidjan | 2018 - 2021',
       description: '',
     },
   ],
@@ -82,10 +82,10 @@ export const defaultData = {
     'Firebase, Docker, Git, CI/CD',
   ],
   certifications: [
-    'GADS 2022 — Google',
-    'TensorFlow for AI & ML — DeepLearning.AI',
-    'iOS Application Development — Meta',
-    'Android Application Development — Meta',
+    'GADS 2022 - Google',
+    'TensorFlow for AI & ML - DeepLearning.AI',
+    'iOS Application Development - Meta',
+    'Android Application Development - Meta',
   ],
   languages: [
     { name: 'Français', level: 'Courant' },

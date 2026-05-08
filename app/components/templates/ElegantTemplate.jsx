@@ -13,7 +13,6 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
   return (
     <div ref={ref} className={styles.page} style={accent}>
       <div className={styles.header}>
-        <div className={styles.headerAccent} />
         {showPhoto && (
           data.photo ? (
             <img src={data.photo} alt="" className={styles.photo} />
@@ -81,7 +80,7 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
       {data.description && (
         <div className={styles.section}>
           <div className={styles.sectionTitle}>
-            {t('sectionDescription').toUpperCase()} <span className={styles.plus}>+</span>
+            {t('sectionDescription').toUpperCase()}
           </div>
           <p className={styles.description}>{data.description}</p>
         </div>
@@ -92,24 +91,30 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
           {data.experiences?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionExperience').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionExperience').toUpperCase()}
               </div>
-              {data.experiences.map((exp) => (
-                <div key={exp.id} className={styles.job}>
-                  <div className={styles.jobName}>{exp.title}</div>
-                  <div className={styles.jobCompany}>{exp.company}{exp.period && ` | ${exp.period}`}</div>
-                  <ul className={styles.jobBullets}>
-                    {exp.bullets?.filter(Boolean).map((b, i) => <li key={i}>{b}</li>)}
-                  </ul>
-                  {exp.result && <div className={styles.jobResult}>{t('keyResult')} : {exp.result}</div>}
-                </div>
-              ))}
+              {data.experiences.map((exp) => {
+                const [company, ...cityParts] = (exp.company || '').split(' — ');
+                const city = cityParts.join(' — ');
+                return (
+                  <div key={exp.id} className={styles.job}>
+                    <div className={styles.jobName}>{exp.title}</div>
+                    {company && <div className={styles.jobCompany}>{company}</div>}
+                    {city && <div className={styles.jobCity}>{city}</div>}
+                    {exp.period && <div className={styles.jobPeriod}>{exp.period}</div>}
+                    <ul className={styles.jobBullets}>
+                      {exp.bullets?.filter(Boolean).map((b, i) => <li key={i}>{b}</li>)}
+                    </ul>
+                    {exp.result && <div className={styles.jobResult}>{t('keyResult')} : {exp.result}</div>}
+                  </div>
+                );
+              })}
             </div>
           )}
           {data.educations?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionEducations').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionEducations').toUpperCase()}
               </div>
               {data.educations.map((edu) => (
                 <div key={edu.id} className={styles.edu}>
@@ -126,7 +131,7 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
           {data.softSkills?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionSoftSkills').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionSoftSkills').toUpperCase()}
               </div>
               <ul className={styles.skillList}>
                 {data.softSkills.filter(Boolean).map((s, i) => <li key={i}>{s}</li>)}
@@ -136,7 +141,7 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
           {data.tools?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionTools').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionTools').toUpperCase()}
               </div>
               <ul className={styles.skillList}>
                 {data.tools.filter(Boolean).map((tool, i) => <li key={i}>{tool}</li>)}
@@ -146,7 +151,7 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
           {data.certifications?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionCertifications').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionCertifications').toUpperCase()}
               </div>
               <ul className={styles.skillList}>
                 {data.certifications.filter(Boolean).map((cert, i) => <li key={i}>{cert}</li>)}
@@ -156,7 +161,7 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
           {data.languages?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionLanguages').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionLanguages').toUpperCase()}
               </div>
               <div className={styles.langList}>
                 {data.languages.map((l, i) => (
@@ -171,7 +176,7 @@ const ElegantTemplate = forwardRef(({ data, accentColor }, ref) => {
           {data.interests?.length > 0 && (
             <div className={styles.section}>
               <div className={styles.sectionTitle}>
-                {t('sectionInterests').toUpperCase()} <span className={styles.plus}>+</span>
+                {t('sectionInterests').toUpperCase()}
               </div>
               {data.interests.map((int, i) => (
                 <div key={i} className={styles.interestItem}>

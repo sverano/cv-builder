@@ -307,7 +307,6 @@ function ListSection({ title, items, field, updateList, addListItem, removeListI
       {items.map((item, i) => (
         <div key={i} className={styles.rowWithBtn}>
           <input value={item} onChange={(e) => updateList(field, i, e.target.value)} />
-          <button onClick={() => removeListItem(field, i)} className={styles.miniBtn}>×</button>
         </div>
       ))}
       <button onClick={() => addListItem(field)} className={styles.addBtn}>{addLabel}</button>

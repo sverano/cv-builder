@@ -9,6 +9,7 @@ import { t as translate } from './lib/i18n';
 import { countries, defaultCountryId, getCountry } from './lib/countries';
 import { exportPDF } from './lib/exportPdf';
 import { exportDocx } from './lib/exportDocx';
+import { importCvFromFile } from './lib/importCv';
 import { defaultData } from './lib/defaultData';
 import { defaultTemplateId } from './lib/templates';
 import styles from './page.module.css';
@@ -20,8 +21,10 @@ export default function Home() {
   const [countryId, setCountryId] = useState(defaultCountryId);
   const [lang, setLang] = useState('fr');
   const [isExporting, setIsExporting] = useState(false);
+  const [isImporting, setIsImporting] = useState(false);
   const [showTemplates, setShowTemplates] = useState(false);
   const previewRef = useRef(null);
+  const importInputRef = useRef(null);
 
   const country = useMemo(() => getCountry(countryId), [countryId]);
   const tt = (key) => translate(lang, key);
@@ -36,11 +39,42 @@ export default function Home() {
   const handlePdfExport = async () => {
     setIsExporting(true);
     try {
-      await exportPDF(previewRef.current, `CV_${data.firstName}_${data.lastName}_${templateId}`);
+      await exportPDF({
+        data,
+        accentColor,
+        lang,
+        country,
+        filename: `CV_${data.firstName}_${data.lastName}_${templateId}`,
+      });
     } catch (e) {
       alert('Error: ' + e.message);
     } finally {
       setIsExporting(false);
+    }
+  };
+
+  const handleImportClick = () => {
+    importInputRef.current?.click();
+  };
+
+  const handleImportFile = async (e) => {
+    const file = e.target.files?.[0];
+    e.target.value = ''; // allow re-selecting same file later
+    if (!file) return;
+    setIsImporting(true);
+    try {
+      const parsed = await importCvFromFile(file);
+      // Merge: keep existing photo (parser can't extract images reliably) and any
+      // user-set country-specific personal info.
+      setData((prev) => ({
+        ...parsed,
+        photo: prev.photo || parsed.photo,
+      }));
+      alert(tt('importSuccess'));
+    } catch (err) {
+      alert(tt('importError') + err.message);
+    } finally {
+      setIsImporting(false);
     }
   };
 
@@ -110,6 +144,21 @@ export default function Home() {
                   className={styles.colorPicker}
                 />
               </div>
+
+              <input
+                ref={importInputRef}
+                type="file"
+                accept="application/pdf,.pdf,.txt"
+                onChange={handleImportFile}
+                style={{ display: 'none' }}
+              />
+              <button
+                onClick={handleImportClick}
+                disabled={isImporting}
+                className={`${styles.btn} ${styles.btnGhost}`}
+              >
+                {isImporting ? tt('importing') : tt('importCv')}
+              </button>
 
               <button
                 onClick={handlePdfExport}
